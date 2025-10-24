@@ -1,0 +1,14 @@
+{
+  "nodes": {
+    "node_id": "int64",
+    "x": "float64",
+    "y": "float64"
+  },
+  "edges": {
+    "edge_id": "int64",
+    "u": "int64",
+    "v": "int64",
+    "length_m": "float64",
+    "features": "array<float32>[?]"
+  }
+}

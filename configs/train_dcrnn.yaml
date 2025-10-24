@@ -1,0 +1,15 @@
+seed: 42
+data:
+  graph_path: data/processed/toy_graph.pq
+training:
+  epochs: 5
+  batch_size: 32
+  lr: 0.001
+model:
+  name: DCRNN
+  hidden_dim: 64
+  steps: 12
+logging:
+  mlflow_uri: null
+  run_name: dcrnn_toy
+artifacts_dir: runs/latest

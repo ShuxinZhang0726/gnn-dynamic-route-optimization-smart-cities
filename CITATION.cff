@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Graph Neural Networks for Dynamic Route Optimization in Smart Cities"
+authors:
+  - family-names: "Wang"
+    given-names: "Kyle"
+    email: "kyle@example.com"
+keywords:
+  - graph neural networks
+  - route optimization
+  - smart cities
+license: MIT
+version: "0.1.0"

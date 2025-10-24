@@ -1,0 +1,15 @@
+seed: 42
+data:
+  graph_path: data/processed/toy_graph.pq
+training:
+  epochs: 5
+  batch_size: 64
+  lr: 0.001
+model:
+  name: GAT
+  hidden_dim: 64
+  heads: 4
+logging:
+  mlflow_uri: null
+  run_name: gat_toy
+artifacts_dir: runs/latest

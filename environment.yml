@@ -1,0 +1,29 @@
+name: gnn-route
+channels:
+  - pytorch
+  - pyg
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - pytorch-geometric
+  - networkx
+  - numpy
+  - pandas
+  - pyarrow
+  - scikit-learn
+  - scipy
+  - pip
+  - pip:
+      - mlflow
+      - hydra-core
+      - omegaconf
+      - pyyaml
+      - tqdm
+      - typer
+      - rich
+      - pre-commit
+      - pytest
+      - mypy
+      - black
+      - isort
